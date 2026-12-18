@@ -143,6 +143,8 @@
   .bio h2 { font-size: clamp(44px, 6vw, 84px); max-width: 9ch; }
   .bio-copy p { max-width: var(--measure); font-size: 19px; line-height: 1.55; }
   .bio-copy p + p { margin-top: 1.2em; }
+  .bio.solo { grid-template-columns: 1fr; }
+  .bio-copy .lead { font-weight: 600; font-size: clamp(21px, 2.2vw, 26px); line-height: 1.35; }
   .bio-copy .facts {
     margin-top: 34px;
     display: grid;
