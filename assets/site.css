@@ -144,6 +144,7 @@
   .bio-copy p { max-width: var(--measure); font-size: 19px; line-height: 1.55; }
   .bio-copy p + p { margin-top: 1.2em; }
   .bio.solo { grid-template-columns: 1fr; }
+  .bio.solo .bio-copy p { max-width: none; }
   .bio-copy .lead { font-weight: 600; font-size: clamp(21px, 2.2vw, 26px); line-height: 1.35; }
   .bio-copy .facts {
     margin-top: 34px;
