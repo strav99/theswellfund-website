@@ -199,6 +199,9 @@
   .tiles.three .tile { min-height: 380px; }
   .tiles.three .tile h3 { font-size: clamp(40px, 4vw, 60px); }
   .tiles.three .tile img + svg + .shade { background: linear-gradient(180deg, rgba(0,0,0,.66) 0%, rgba(0,0,0,.40) 45%, rgba(0,0,0,.50) 100%); }
+  .tiles.services .tile img + svg + .shade { background: linear-gradient(180deg, rgba(0,0,0,.66) 0%, rgba(0,0,0,.40) 45%, rgba(0,0,0,.50) 100%); }
+  .now + .work { padding-top: clamp(48px, 8vh, 96px); }
+  .bio .portrait { margin-top: 28px; margin-bottom: 0; }
   .tiles.quiet { margin-top: 14px; }
   .tiles.quiet.four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .tiles.quiet .tile { min-height: 230px; padding: 22px 22px 20px; justify-content: flex-end; }
