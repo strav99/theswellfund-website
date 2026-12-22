@@ -88,9 +88,9 @@
     line-height: 1.35;
   }
   .hero .lede strong { font-weight: 600; }
-  .hero .lede { max-width: none; font-size: clamp(17px, 1.55vw, 22px); }
+  .hero .lede { max-width: none; font-size: clamp(17px, 2vw, 22px); }
   .hero .lede span { display: block; }
-  @media (min-width: 1000px) { .hero .lede span { white-space: nowrap; } }
+  @media (min-width: 901px) { .hero .lede { font-size: clamp(14px, 1.55vw, 22px); } .hero .lede span { white-space: nowrap; } }
   .hero .define { font-size: 16px; font-weight: 300; line-height: 1.5; max-width: 62ch; margin-top: 16px; }
   .hero .define strong { font-weight: 600; }
   .hero-photo {
