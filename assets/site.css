@@ -87,6 +87,10 @@
     margin-top: 20px;
     line-height: 1.35;
   }
+  .hero .lede strong { font-weight: 600; }
+  .hero .lede { max-width: 40ch; }
+  .hero .define { font-size: 16px; font-weight: 300; line-height: 1.5; max-width: 62ch; margin-top: 16px; }
+  .hero .define strong { font-weight: 600; }
   .hero-photo {
     position: relative;
     overflow: hidden;
